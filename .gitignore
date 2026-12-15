@@ -19,10 +19,11 @@ pyproject.toml
 # VS Code
 .vscode/
 
-# Datasets
-Data/*
-
-
+# Datasets: the team commits Data/images_256, Data/labels.csv and the annotations JSON,
+# so Data/ itself is not ignored. These are large local-only copies that should stay out of the repo.
+Data/metadata/
+Data/iwildcam_subset/
+Data/*.zip
 
 # Run logs and large generated files
 logs/
