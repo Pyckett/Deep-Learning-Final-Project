@@ -14,11 +14,11 @@ Team Perceptrons trail-cam project: a multi-model deep learning system (CNN, NLP
 ## Repository layout
 
 ```
-Data/            dataset (not committed, see "Get the data")
+Data/            dataset (see "Get the data")
 Notebooks/       one notebook per component
 models/          saved trained models (models/autoencoder/ ...)
 outputs/         plots, metrics and sample outputs (outputs/autoencoder/ ...)
-AI_usage.md      how AI was used, per team member
+AI_usage.md      how AI was used (one shared file for the team)
 requirements.yml conda environment
 ```
 
@@ -35,15 +35,14 @@ conda activate Deep-Learning-Final-Project
 
 ## 2. Get the data
 
-The data is not stored in the repo (`Data/` is git-ignored). Get the team's `iwildcam_subset.zip` (about 7,000 images, 10 species plus "empty", 125 MB) from the shared Google Drive and unzip it so you have:
+The dataset is the team's iWildCam subset (about 7,000 images, 10 species plus "empty"). Locally, the notebook expects these files in the repo's `Data/` folder:
 
 ```
-Data/iwildcam_subset/
-    images_256/      the photos
-    labels.csv       label, train/val/test split, burst id, camera location
-    detections.csv   MegaDetector bounding boxes
-    README.md        column descriptions
+Data/images_256/   the photos (committed by the team)
+Data/labels.csv    label, train/val/test split, burst id, camera location
 ```
+
+Do not commit the other large raw dataset files (the zip and the detection and test JSON files). On Colab, the shared `iwildcam_subset.zip` is copied and unzipped by the notebook's setup cell instead (see below).
 
 Use the `split` column in `labels.csv` so everyone trains and tests on the same images.
 
@@ -58,7 +57,7 @@ jupyter notebook Notebooks/autoencoder.ipynb
 **Autoencoder** (`Notebooks/autoencoder.ipynb`)
 - Trains a convolutional autoencoder to remove noise from 64x64 photos, compares latent sizes (16 / 64 / 256), and evaluates against the clean originals on the test split.
 - Takes about 10-20 minutes on a laptop CPU (a few minutes on a Colab GPU).
-- Produces in `outputs/autoencoder/`: `metrics.json`, `reconstructions.png`, `training_curve.png`, `latent_size_experiment.png`, `error_distribution.png`, and the latent codes `latents_empty.npy` / `latents_animal.npy`. The trained model is saved to `models/autoencoder/autoencoder.keras` (this file is git-ignored because it is large, so running the notebook re-creates it).
+- Produces in `outputs/autoencoder/`: `metrics.json`, `reconstructions.png`, `training_curve.png`, `latent_size_experiment.png`, `error_distribution.png`, and the latent codes `latents_empty.npy` / `latents_animal.npy`. The trained model is saved to `models/autoencoder/autoencoder.keras` (about 50 MB, so do not commit it; running the notebook re-creates it).
 - The notebook also contains the autoencoder's report section (architecture, experiments, results, Part 5 answers).
 
 **CNN**, **NLP** and **GAN**: _TEAM: add the notebook name, what it produces, and its run time._
@@ -72,5 +71,5 @@ _TEAM: describe the end-to-end pipeline once the components are connected (input
 
 ## Documentation
 
-- `AI_usage.md`: how AI tools were used by each team member.
+- `AI_usage.md`: how AI tools were used (one shared file for the team).
 - Each notebook contains its own component report. _TEAM: link the combined final report and slides here._
