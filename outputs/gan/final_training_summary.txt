@@ -1,0 +1,10 @@
+configuration: {'latent_dim': 100, 'g_filters': 64, 'd_filters': 64, 'extra_conv': False, 'd_bn': False, 'dropout': 0.3, 'real_label': 0.9, 'lr_g': 0.0002, 'lr_d': 0.0002, 'conditional': False}
+training images: 6193
+image size: 64x64x3
+batch size: 64
+epochs: 200
+generator params: 3609347
+discriminator params: 2764737
+training time (min): 2.1
+final 10 epochs - D acc real / fake: (0.744, 0.93)
+final 10 epochs - D / G loss: (0.897, 1.833)

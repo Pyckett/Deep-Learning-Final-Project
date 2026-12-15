@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+uv.lock
+pyproject.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Datasets: the team commits Data/images_256, Data/labels.csv and the annotations JSON,
+# so Data/ itself is not ignored. These are large local-only copies that should stay out of the repo.
+Data/metadata/
+Data/iwildcam_subset/
+Data/*.zip
+
+# Run logs and large generated files
+logs/
+outputs/gan/cache/

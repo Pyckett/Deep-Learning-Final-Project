@@ -1,0 +1,1 @@
+{"latent_dim":100,"g_filters":64,"d_filters":64,"extra_conv":false,"d_bn":false,"dropout":0.3,"real_label":0.9,"lr_g":0.0002,"lr_d":0.0002,"conditional":false}
