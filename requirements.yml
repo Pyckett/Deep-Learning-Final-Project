@@ -1,15 +1,21 @@
+
 name: Deep-Learning-Final-Project
+
 channels:
   - conda-forge
   - defaults
+
 dependencies:
   - python=3.11
   - numpy
   - pandas
   - seaborn
-  - tensorboard
-  - tensorflow
   - scikit-learn
   - matplotlib
   - jupyter
+  - ipykernel
   - pip
+
+  - pip:
+      - tensorflow
+      - tensorboard
