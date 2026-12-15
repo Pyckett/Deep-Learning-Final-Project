@@ -20,4 +20,4 @@ python -m ipykernel install --user --name dl-gan --display-name "Python (dl-gan)
 mkdir -p logs
 echo
 echo "Setup done. Check that TensorFlow sees a GPU (runs a short GPU job):"
-echo "  srun --gres=gpu:1 --time=10 bash -c 'module load $PY_MODULE && $VENV/bin/python -c \"import tensorflow as tf; print(tf.config.list_physical_devices(\\\"GPU\\\"))\"'"
+echo "  srun --gres=gpu:1 --time=10 bash -lc \"module load $PY_MODULE && $VENV/bin/python -c 'import tensorflow as tf; print(tf.config.list_physical_devices())'\""
