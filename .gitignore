@@ -23,3 +23,7 @@ pyproject.toml
 Data/*
 
 
+
+# Run logs and large generated files
+logs/
+outputs/gan/cache/
