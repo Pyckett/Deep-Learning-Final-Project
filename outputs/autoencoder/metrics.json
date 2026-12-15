@@ -1,0 +1,7 @@
+{
+  "noisy_input_mse_baseline": 0.06294260174036026,
+  "denoised_mse": 0.020550251007080078,
+  "mean_error_empty": 0.02685750648379326,
+  "mean_error_animal": 0.014004343189299107,
+  "anomaly_auc": 0.23236060448150075
+}
