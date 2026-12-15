@@ -23,3 +23,6 @@ pyproject.toml
 Data/*
 
 
+
+# Trained model weights (re-create by running the notebooks; large files)
+models/**/*.keras
