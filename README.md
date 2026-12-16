@@ -60,7 +60,15 @@ jupyter notebook Notebooks/autoencoder.ipynb
 - Produces in `outputs/autoencoder/`: `metrics.json`, `reconstructions.png`, `training_curve.png`, `latent_size_experiment.png`, `error_distribution.png`, and the latent codes `latents_empty.npy` / `latents_animal.npy`. The trained model is saved to `models/autoencoder/autoencoder.keras` (about 50 MB, so do not commit it; running the notebook re-creates it).
 - The notebook also contains the autoencoder's report section (architecture, experiments, results, Part 5 answers).
 
-**CNN**, **NLP** and **GAN**: _TEAM: add the notebook name, what it produces, and its run time._
+**GAN** (`Notebooks/gan.ipynb`)
+- Trains a DCGAN that generates 64x64 trail-camera animal images from 6,193 animal crops cut from the photos using the MegaDetector boxes in `detections.csv`, runs 8 hyperparameter experiments (noise size, label smoothing, discriminator batch norm and dropout, deeper generator, species-conditional GAN), then trains the final model for 200 epochs.
+- Takes about 10-15 minutes on an NVIDIA L40S GPU (PSU's ORCA cluster). On a Colab T4 the notebook uses shorter defaults (30 epochs per experiment, 5 experiments, 150 final epochs).
+- Produces in `outputs/gan/`: `plots/` (loss and discriminator-accuracy curves, training progression, final sample grid, nearest-neighbour check, experiment comparison and `experiment_summary.csv`), `grids/` (sample grids saved at intervals), `generated/` (images made on demand), and `final_training_summary.txt`. The trained generator is saved to `outputs/gan/models/final_generator.keras`.
+- Data: locally it reads `Data/iwildcam_subset/` (`images_256/`, `labels.csv`, `detections.csv`); on Colab it unzips `iwildcam_subset.zip` from `MyDrive/DL-Final-Project/`. To run on ORCA: `bash scripts/orca_setup.sh` once, then `sbatch scripts/orca_gan_job.sh`.
+- The notebook also contains the GAN's report section (architecture, experiment notes, evaluation, summary).
+**CNN** (`Notebooks/cnn.ipynb`)
+  
+ **NLP** (`Notebooks/julien_NLP-annotationcsv.ipynb` and `Notebooks/julien_NLP-modelbuilding.ipynb`) 
 
 ### Running on Google Colab
 Add the shared zip to your Drive (Organize > Add shortcut > My Drive), choose **Runtime > Change runtime type > GPU**, and run the setup cell at the top of the notebook. It copies the data to Colab's local disk and unzips it. If the shared item is a folder instead of a zip, copy it to `/content/data/` with `!cp -r`.
