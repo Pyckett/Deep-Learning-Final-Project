@@ -1,5 +1,5 @@
 # Drew Pickett - CNN
-
+I used AI to help me research what combinations of hyperparameters I should test for my convolutional neural network in order to produce the highest accuracy and lowest test loss.
 
 # Joe Klinck - GAN
 
