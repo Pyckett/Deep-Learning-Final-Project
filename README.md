@@ -7,7 +7,7 @@ Team Perceptrons trail-cam project: a multi-model deep learning system (CNN, NLP
 | Component | Owner | Notebook | Status |
 |---|---|---|---|
 | Autoencoder (denoising + latent codes) | Martin Lam | `Notebooks/autoencoder.ipynb` | done |
-| CNN (species classification) | _TEAM: add name_ | _TEAM: add notebook_ | |
+| CNN (species classification) | _TEAM: Drew Pickett | `Notebooks/CNN.ipynb` | done |
 | NLP (LSTM / Transformer) | _TEAM: add name_ | _TEAM: add notebook_ | |
 | GAN (image generation) | _TEAM: add name_ | _TEAM: add notebook_ | |
 
@@ -67,7 +67,7 @@ Add the shared zip to your Drive (Organize > Add shortcut > My Drive), choose **
 
 ## 4. Run the full system
 
-_TEAM: describe the end-to-end pipeline once the components are connected (inputs, order of components, how outputs feed the next step, and where the final output is saved)._
+Run each notebook codes cells top to bottom.
 
 ## Documentation
 
