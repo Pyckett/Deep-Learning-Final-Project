@@ -68,6 +68,7 @@ jupyter notebook Notebooks/autoencoder.ipynb
 - The notebook also contains the GAN's report section (architecture, experiment notes, evaluation, summary).
   
 **CNN** (`Notebooks/cnn.ipynb`)
+- I created a CNN model for species classification using our trail cam image data set and the image_annotations.json file for classification labels. The user can run the model and then test it themselves to see the models predictions vs actual species classifications.
   
  **NLP** (`Notebooks/julien_NLP-annotationcsv.ipynb` and `Notebooks/julien_NLP-modelbuilding.ipynb`) 
 
