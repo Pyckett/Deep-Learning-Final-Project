@@ -11,3 +11,4 @@ I used CLAUDE from anthropic. Our initial dataset was very large (100GB), so I u
 I had  ChatGPT AI explain to me teacher forcing, perplexity, masking, and autoregressive generation, and further asked it to help me with understanding the CNN-LSTM architecture, LSTM initial states,  MobileNetV2 feature extraction, and how to use a pretrained base for my NLP task.  Lastly, I asked for help on understanding the general workflow of how to implement a CNN-LSTM architecture,  along with how to manually create captions, given the  fact that the dataset had no columns containing text.
 
 # Martin Lam - AE
+I used AI to help me understand what to do in the project. I also used it to verify my work and used it to help write code related to Google Colab.
