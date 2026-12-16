@@ -72,4 +72,5 @@ Run each notebook codes cells top to bottom.
 ## Documentation
 
 - `AI_usage.md`: how AI tools were used (one shared file for the team).
-- Each notebook contains its own component report. https://docs.google.com/presentation/d/1fhG0DBvWLUmg3v_dy--ho8FgDuNuYWgutn8BEcBhAT4/edit?slide=id.h4187120011efe998_0_0#slide=id.h4187120011efe998_0_0
+- Each notebook contains its own component report.
+- Slide Deck: https://docs.google.com/presentation/d/1fhG0DBvWLUmg3v_dy--ho8FgDuNuYWgutn8BEcBhAT4/edit?slide=id.h4187120011efe998_0_0#slide=id.h4187120011efe998_0_0
