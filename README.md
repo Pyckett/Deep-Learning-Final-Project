@@ -66,6 +66,7 @@ jupyter notebook Notebooks/autoencoder.ipynb
 - Produces in `outputs/gan/`: `plots/` (loss and discriminator-accuracy curves, training progression, final sample grid, nearest-neighbour check, experiment comparison and `experiment_summary.csv`), `grids/` (sample grids saved at intervals), `generated/` (images made on demand), and `final_training_summary.txt`. The trained generator is saved to `outputs/gan/models/final_generator.keras`.
 - Data: locally it reads `Data/iwildcam_subset/` (`images_256/`, `labels.csv`, `detections.csv`); on Colab it unzips `iwildcam_subset.zip` from `MyDrive/DL-Final-Project/`. To run on ORCA: `bash scripts/orca_setup.sh` once, then `sbatch scripts/orca_gan_job.sh`.
 - The notebook also contains the GAN's report section (architecture, experiment notes, evaluation, summary).
+  
 **CNN** (`Notebooks/cnn.ipynb`)
   
  **NLP** (`Notebooks/julien_NLP-annotationcsv.ipynb` and `Notebooks/julien_NLP-modelbuilding.ipynb`) 
