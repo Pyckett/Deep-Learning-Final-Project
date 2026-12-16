@@ -70,7 +70,17 @@ jupyter notebook Notebooks/autoencoder.ipynb
 **CNN** (`Notebooks/cnn.ipynb`)
 - I created a CNN model for species classification using our trail cam image data set and the image_annotations.json file for classification labels. The user can run the model and then test it themselves to see the models predictions vs actual species classifications. The model performed well and produced an accuracy of 93% and a test loss of 0.28.
   
- **NLP** (`Notebooks/julien_NLP-annotationcsv.ipynb` and `Notebooks/julien_NLP-modelbuilding.ipynb`) 
+ **NLP** (`Notebooks/julien_NLP-annotationcsv.ipynb` and `Notebooks/julien_NLP-modelbuilding.ipynb`)
+  **NLP** (`Notebooks/julien_NLP-annotationcsv.ipynb` and `Notebooks/julien_NLP-modelbuilding.ipynb`) 
+ - Annotations.ipynbbuilds textual captions for the dataset. I accomplished this by first building a dictionary representing relevant attributes that were common among a handful of photos. (vegetation, lighting, animal count, environment, etc).  Then using a function I displayed the image to be able to manually label captions  based on what I saw combining user input and saving the results of each annotated image to a csv.
+ - Modelbuilding.ipynb primarily focuses on data preprocessing, model creation / compilation and evaluation, although defining how captions are generated is finalized at the very start of the notebook.
+ -  This is done by  defining 11 seperate dictionaries, (sky_dict, env_dict, etc)  with the key being the value I had manually selected in annotations.csv, and the corresponding value being a predefined sentence such as "The sky is visible.". I then created a generate_caption function which takes in a image and assigns all of  options I had selected before joining it as a sentence to be returned.
+ -  For data preprocessing, I defined a start and stop token to indicate when the LSTM model should start generating and stop generating words.
+ -  A vectorizer was then implemented to define how captions are generated, along with establishing the vocabulary of possible words, and converting text into numeric token IDs. 
+ -  Then, images were preprocessed using a function which resized the image, normalized pixel values, and created a array representing the numeric pixel color values of the image. 
+ - I used a pretrained base (MobileNetV2), passing in the resized image, using imagenet as its weights and froze training.
+ - After Instantiating the LSTM along with its initial and hidden states, tokens are then converted to meaningful vector embeddings.
+ - The model then takes in both the text input (vector embeddings) along with image input to rely on text input to form coherent sentences, while relying on image input to accurately describe what is show in the image. 
 
 ### Running on Google Colab
 Add the shared zip to your Drive (Organize > Add shortcut > My Drive), choose **Runtime > Change runtime type > GPU**, and run the setup cell at the top of the notebook. It copies the data to Colab's local disk and unzips it. If the shared item is a folder instead of a zip, copy it to `/content/data/` with `!cp -r`.
