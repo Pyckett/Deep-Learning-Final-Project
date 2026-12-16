@@ -8,8 +8,8 @@ Team Perceptrons trail-cam project: a multi-model deep learning system (CNN, NLP
 |---|---|---|---|
 | Autoencoder (denoising + latent codes) | Martin Lam | `Notebooks/autoencoder.ipynb` | done |
 | CNN (species classification) | Drew Pickett | `Notebooks/CNN.ipynb` | done |
-| NLP (LSTM / Transformer) | _TEAM: add name_ | _TEAM: add notebook_ | |
-| GAN (image generation) | _TEAM: add name_ | _TEAM: add notebook_ | |
+| NLP (LSTM / Transformer) | Julian Smith | `Notebooks/julien_NLP-annotationcsv.ipynb` and `Notebooks/julien_NLP-modelbuilding.ipynb` | done |
+| GAN (image generation) | Joe Klinck | `Notebooks/gan.ipynb` | done |
 
 ## Repository layout
 
